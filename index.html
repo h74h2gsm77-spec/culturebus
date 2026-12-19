@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    
+    <!-- Google Fonts: Bitter (700) & Montserrat / Gotham Fallback (400, 700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-teal: #11ac9d;
+            --deep-teal: #006f71;
+            --accent-orange: #faa63f;
+            --bg-light: #f8f9fa;
+            --text-dark: #2d3748;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Body Copy: Gotham Book (or Montserrat Regular) */
+        body {
+            font-family: 'Gotham', 'Gotham Book', 'Montserrat', sans-serif;
+            font-weight: 400;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+        }
+
+        /* Major Headlines: Bitter Bold */
+        h1, h2 {
+            font-family: 'Bitter', serif;
+            font-weight: 700;
+            color: var(--deep-teal);
+            margin-bottom: 1rem;
+        }
+
+        /* Sub Headlines: GOTHAM BOLD (ALL CAPS) */
+        .subheading, h3 {
+            font-family: 'Gotham', 'Gotham Bold', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--primary-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Header Navigation */
+        header {
+            background-color: var(--deep-teal);
+            padding: 1.2rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Bitter', serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background-color: var(--primary-teal);
+            color: #ffffff;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #ffffff;
+            font-size: 2.8rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto 2rem auto;
+        }
+
+        /* Call-To-Action Button */
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--accent-orange);
+            color: #ffffff;
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .btn-cta:hover {
+            background-color: #e59530;
+        }
+
+        /* Main Section Container */
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-teal);
+            color: #ffffff;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <a href="#" class="logo">BRAND LOGO</a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <p class="subheading" style="color: var(--accent-orange);">Welcome To Our Site</p>
+        <h1>Your Main Headline Goes Here</h1>
+        <p>This paragraph uses Gotham Book to share your primary intro or mission statement in a clean, readable layout.</p>
+        <a href="#contact" class="btn-cta">Get In Touch</a>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section id="about" class="section">
+            <p class="subheading">Who We Are</p>
+            <h2>About Our Brand</h2>
+            <p>Replace this text with your specific body content. Headings automatically format in Bitter Bold, sub-headlines render in uppercase Gotham Bold, and body text stays clear in Gotham Book.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Brand. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
