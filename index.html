@@ -17,6 +17,7 @@
             --accent-orange: #faa63f;
             --bg-light: #f8f9fa;
             --text-dark: #2d3748;
+            --white: #ffffff;
         }
 
         * {
@@ -35,7 +36,7 @@
         }
 
         /* Major Headlines: Bitter Bold */
-        h1, h2 {
+        h1, h2, h3 {
             font-family: 'Bitter', serif;
             font-weight: 700;
             color: var(--deep-teal);
@@ -43,7 +44,7 @@
         }
 
         /* Sub Headlines: GOTHAM BOLD (ALL CAPS) */
-        .subheading, h3 {
+        .subheading {
             font-family: 'Gotham', 'Gotham Bold', 'Montserrat', sans-serif;
             font-weight: 700;
             text-transform: uppercase;
@@ -68,7 +69,7 @@
         }
 
         nav a {
-            color: #ffffff;
+            color: var(--white);
             text-decoration: none;
             margin-left: 1.5rem;
             font-family: 'Gotham', 'Montserrat', sans-serif;
@@ -85,13 +86,13 @@
         /* Hero Banner */
         .hero {
             background-color: var(--primary-teal);
-            color: #ffffff;
+            color: var(--white);
             padding: 5rem 2rem;
             text-align: center;
         }
 
         .hero h1 {
-            color: #ffffff;
+            color: var(--white);
             font-size: 2.8rem;
         }
 
@@ -101,40 +102,193 @@
             margin: 0 auto 2rem auto;
         }
 
-        /* Call-To-Action Button */
-        .btn-cta {
+        /* CTA Buttons */
+        .btn-cta-primary {
             display: inline-block;
             background-color: var(--accent-orange);
-            color: #ffffff;
+            color: var(--white);
             font-family: 'Gotham', 'Montserrat', sans-serif;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 0.8rem 2rem;
+            padding: 0.9rem 2rem;
             border-radius: 4px;
             text-decoration: none;
-            transition: background 0.2s ease;
+            transition: background 0.2s ease, transform 0.1s ease;
         }
 
-        .btn-cta:hover {
+        .btn-cta-primary:hover {
             background-color: #e59530;
+            transform: translateY(-2px);
         }
 
-        /* Main Section Container */
+        .btn-cta-secondary {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--deep-teal);
+            border: 2px solid var(--deep-teal);
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.85rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-cta-secondary:hover {
+            background-color: var(--deep-teal);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Main Container */
         .container {
-            max-width: 900px;
+            max-width: 950px;
             margin: 3rem auto;
             padding: 0 1.5rem;
         }
 
-        .section {
+        /* Problem & Solution Container */
+        .framework-section {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 4rem;
+        }
+
+        /* Problem Callout Box */
+        .problem-box {
+            background-color: #f0fdfa;
+            border-left: 5px solid var(--primary-teal);
+            padding: 1.8rem 2rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 2.5rem;
+        }
+
+        .problem-box h2 {
+            font-size: 1.6rem;
+            color: var(--deep-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Answer Box */
+        .answer-box {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .answer-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .answer-box p {
+            font-size: 1.15rem;
+            max-width: 750px;
+            margin: 0 auto;
+            color: #4a5568;
+        }
+
+        /* Framework Graphic / Picture Container */
+        .framework-img-container {
+            text-align: center;
+            margin: 2rem 0 3rem 0;
+        }
+
+        .framework-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 6 Routes Grid */
+        .routes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2.5rem 0 3.5rem 0;
+        }
+
+        .route-card {
+            background-color: var(--bg-light);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.8rem 1.5rem;
+            text-align: left;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .route-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+            border-color: var(--primary-teal);
+        }
+
+        .route-icon {
+            font-size: 2.2rem;
+            margin-bottom: 0.8rem;
+            display: inline-block;
+        }
+
+        .route-card h4 {
+            font-family: 'Gotham', 'Gotham Bold', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1rem;
+            color: var(--deep-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        .route-card p {
+            font-size: 0.95rem;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+
+        /* End Result Banner */
+        .result-box {
+            background-color: var(--deep-teal);
+            color: var(--white);
+            border-radius: 10px;
+            padding: 2.5rem 2rem;
+            text-align: center;
             margin-bottom: 3rem;
+        }
+
+        .result-box .subheading {
+            color: var(--accent-orange);
+        }
+
+        .result-box h2 {
+            color: var(--white);
+            font-size: 1.8rem;
+            max-width: 750px;
+            margin: 0.5rem auto 0 auto;
+        }
+
+        /* CTA Actions Box */
+        .cta-container {
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.2rem;
+            margin-top: 1.5rem;
         }
 
         /* Footer */
         footer {
             background-color: var(--deep-teal);
-            color: #ffffff;
+            color: var(--white);
             text-align: center;
             padding: 2rem;
             font-size: 0.85rem;
@@ -143,15 +297,13 @@
 </head>
 <body>
 
-    <!-- Header Navigation with White Logo -->
+    <!-- Header Navigation -->
     <header>
         <a href="#">
             <img src="culturebus.w.horizontal.png" alt="Culturebus Logo" class="logo-img">
         </a>
         <nav>
-            <a href="#about">About</a>
-            <a href="#experiences">Experiences</a>
-            <a href="#schedule">Schedule</a>
+            <a href="#framework">Framework</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
@@ -159,30 +311,108 @@
     <!-- Hero Section -->
     <section class="hero">
         <p class="subheading" style="color: var(--accent-orange);">Welcome To Culturebus</p>
-        <h1>Discover Local Culture & Arts</h1>
-        <p>Connecting people with rich cultural experiences, local arts, and community heritage.</p>
-        <a href="#contact" class="btn-cta">Get In Touch</a>
+        <h1>Align Your Team & Vision</h1>
+        <p>Connecting leadership, daily practices, and organizational culture for lasting impact.</p>
+        <a href="#framework" class="btn-cta-primary">Explore The 6-Route Tool</a>
     </section>
 
-    <!-- Main Content Sections -->
+    <!-- Main Content -->
     <main class="container">
-        <section id="about" class="section">
-            <p class="subheading">Who We Are</p>
-            <h2>About Culturebus</h2>
-            <p>Culturebus brings cultural journeys directly to the community. Replace this text with your specific mission statement, background, or story.</p>
+        
+        <!-- 6-Route Framework Section -->
+        <section id="framework" class="framework-section">
+            
+            <!-- Problem Question -->
+            <div class="problem-box">
+                <p class="subheading">The Challenge</p>
+                <h2>Ever struggle to get your team on the same page with your vision once the week gets busy?</h2>
+            </div>
+
+            <!-- Answer -->
+            <div class="answer-box">
+                <p class="subheading">The Solution</p>
+                <h3>The 6-Route Master Tool</h3>
+                <p>CultureBus turns your vision into daily practices using the 6-Route Master Tool to line up your vision, systems, and team.</p>
+            </div>
+
+            <!-- Framework Graphic / Picture Placeholder -->
+            <!-- Upload your picture to your GitHub repo and update "your-picture-filename.png" below -->
+            <div class="framework-img-container">
+                <img src="your-picture-filename.png" alt="Culturebus 6-Route Master Tool Diagram" class="framework-img">
+            </div>
+
+            <!-- 6 Routes Grid -->
+            <div class="routes-grid">
+                
+                <!-- Route 1 -->
+                <div class="route-card">
+                    <div class="route-icon">🌱</div>
+                    <h4>Route 1: Culture Cultivation</h4>
+                    <p>Helping groups build common language around shared values, like the 5 COTW values, plus scripture, skills, character, admin, and story.</p>
+                </div>
+
+                <!-- Route 2 -->
+                <div class="route-card">
+                    <div class="route-icon">🤝</div>
+                    <h4>Route 2: Handcrafted Teams</h4>
+                    <p>Building trust and serving one another around the table, using your 15-question relational equity assessment and 10 plug-and-play relational activities.</p>
+                </div>
+
+                <!-- Route 3 -->
+                <div class="route-card">
+                    <div class="route-icon">🧱</div>
+                    <h4>Route 3: Building Foundations</h4>
+                    <p>Setting up simple, repeatable systems, like a single open Google Doc hub instead of scattered or locked tools.</p>
+                </div>
+
+                <!-- Route 4 -->
+                <div class="route-card">
+                    <div class="route-icon">🛠️</div>
+                    <h4>Route 4: Effectively Equipping</h4>
+                    <p>Multiplying leaders through "I do, you watch," "I do, you help," "You do, I help," and "You do, I celebrate," aiming to replace yourself and be a hero maker.</p>
+                </div>
+
+                <!-- Route 5 -->
+                <div class="route-card">
+                    <div class="route-icon">✨</div>
+                    <h4>Route 5: Irresistible Environments</h4>
+                    <p>The wheel or frame formed when Routes 1 through 4 work together seamlessly.</p>
+                </div>
+
+                <!-- Route 6 -->
+                <div class="route-card">
+                    <div class="route-icon">🔄</div>
+                    <h4>Route 6: Anticipating Transitions</h4>
+                    <p>The outer rubber that handles change and turning points, like COTW growing from 8 groups in India in 2019 to 32 global and 120 national groups today.</p>
+                </div>
+
+            </div>
+
+            <!-- End Result -->
+            <div class="result-box">
+                <p class="subheading">The End Result</p>
+                <h2>You build a vision-centered culture where everyone knows their seat on the bus and moves together.</h2>
+            </div>
+
+            <!-- Call to Action Buttons -->
+            <div class="cta-container" id="contact">
+                <p class="subheading">Take The Next Step</p>
+                <h3>Start Building Your Culture</h3>
+                <div class="cta-buttons">
+                    <!-- Primary CTA: Email Request for Culture Assessment -->
+                    <a href="mailto:your-email@culturebus.com?subject=Request%20Culture%20Assessment&body=Hi%20Culturebus%20Team,%20I%20would%20like%20to%20request%20a%20copy%20of%20the%20Culture%20Assessment." class="btn-cta-primary">
+                        Take the Culture Assessment
+                    </a>
+                    
+                    <!-- Secondary CTA: Direct Link to Relational Equity Assessment -->
+                    <a href="https://your-assessment-link.com" target="_blank" class="btn-cta-secondary">
+                        Take the Relational Equity Assessment
+                    </a>
+                </div>
+            </div>
+
         </section>
 
-        <section id="experiences" class="section">
-            <p class="subheading">What We Offer</p>
-            <h2>Our Experiences</h2>
-            <p>Details about upcoming tours, events, workshops, or community outings go here.</p>
-        </section>
-
-        <section id="contact" class="section">
-            <p class="subheading">Get Connected</p>
-            <h2>Contact Us</h2>
-            <p>Reach out to learn more or join our next journey.</p>
-        </section>
     </main>
 
     <!-- Footer -->
