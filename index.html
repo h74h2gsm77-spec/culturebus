@@ -111,7 +111,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 0.9rem 2rem;
+            padding: 0.9rem 1.8rem;
             border-radius: 4px;
             text-decoration: none;
             transition: background 0.2s ease, transform 0.1s ease;
@@ -131,7 +131,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 0.85rem 2rem;
+            padding: 0.85rem 1.8rem;
             border-radius: 4px;
             text-decoration: none;
             transition: all 0.2s ease;
@@ -150,7 +150,7 @@
             padding: 0 1.5rem;
         }
 
-        /* Problem & Solution Container */
+        /* Framework Section Container */
         .framework-section {
             background: var(--white);
             border-radius: 12px;
@@ -247,7 +247,7 @@
         .route-card p {
             font-size: 0.95rem;
             color: #4a5568;
-            line-height: 1.5;
+            line-height: 1.55;
         }
 
         /* End Result Banner */
@@ -257,7 +257,7 @@
             border-radius: 10px;
             padding: 2.5rem 2rem;
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 3.5rem;
         }
 
         .result-box .subheading {
@@ -271,18 +271,42 @@
             margin: 0.5rem auto 0 auto;
         }
 
-        /* CTA Actions Box */
+        /* Assessment CTA Section */
         .cta-container {
             text-align: center;
-            margin-top: 2.5rem;
+            padding-top: 1rem;
         }
 
-        .cta-buttons {
+        .assessment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+            text-align: left;
+        }
+
+        .assessment-card {
+            border: 2px solid var(--primary-teal);
+            border-radius: 10px;
+            padding: 2rem 1.8rem;
+            background-color: #f0fdfa;
             display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1.2rem;
-            margin-top: 1.5rem;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .assessment-card h4 {
+            font-family: 'Bitter', serif;
+            font-size: 1.4rem;
+            color: var(--deep-teal);
+            margin-bottom: 0.8rem;
+        }
+
+        .assessment-card p {
+            font-size: 0.98rem;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
         }
 
         /* Footer */
@@ -304,7 +328,8 @@
         </a>
         <nav>
             <a href="#framework">Framework</a>
-            <a href="#contact">Contact</a>
+            <a href="#assessments">Assessments</a>
+            <a href="#assessments">Contact</a>
         </nav>
     </header>
 
@@ -336,7 +361,6 @@
             </div>
 
             <!-- Framework Graphic / Picture Placeholder -->
-            <!-- Upload your picture to your GitHub repo and update "your-picture-filename.png" below -->
             <div class="framework-img-container">
                 <img src="your-picture-filename.png" alt="Culturebus 6-Route Master Tool Diagram" class="framework-img">
             </div>
@@ -348,42 +372,42 @@
                 <div class="route-card">
                     <div class="route-icon">🌱</div>
                     <h4>Route 1: Culture Cultivation</h4>
-                    <p>Helping groups build common language around shared values, like the 5 COTW values, plus scripture, skills, character, admin, and story.</p>
+                    <p>Ever see your vision fade once the week gets busy? Culture Cultivation gives you a clear story and rhythm so your team rallies around the same "why."</p>
                 </div>
 
                 <!-- Route 2 -->
                 <div class="route-card">
-                    <div class="route-icon">🤝</div>
-                    <h4>Route 2: Handcrafted Teams</h4>
-                    <p>Building trust and serving one another around the table, using your 15-question relational equity assessment and 10 plug-and-play relational activities.</p>
+                    <div class="route-icon">🧱</div>
+                    <h4>Route 2: Building Foundations</h4>
+                    <p>Ever feel like your ministry runs like Jenga every time a storm hits? Building Foundations sets up a Central Hub and simple forms so chaos stops hijacking Sunday.</p>
                 </div>
 
                 <!-- Route 3 -->
                 <div class="route-card">
-                    <div class="route-icon">🧱</div>
-                    <h4>Route 3: Building Foundations</h4>
-                    <p>Setting up simple, repeatable systems, like a single open Google Doc hub instead of scattered or locked tools.</p>
+                    <div class="route-icon">🤝</div>
+                    <h4>Route 3: Handcrafted Teams</h4>
+                    <p>Ever wonder why willing people still end up in the wrong seats and clash? Handcrafted Teams uses the Relational Equity Assessment to spot fit and build unity around real relationships.</p>
                 </div>
 
                 <!-- Route 4 -->
                 <div class="route-card">
                     <div class="route-icon">🛠️</div>
                     <h4>Route 4: Effectively Equipping</h4>
-                    <p>Multiplying leaders through "I do, you watch," "I do, you help," "You do, I help," and "You do, I celebrate," aiming to replace yourself and be a hero maker.</p>
+                    <p>Ever wish there were two of you when it is time to train? Effectively Equipping gives you focused reps and dialogue so leaders can actually hand off the work.</p>
                 </div>
 
                 <!-- Route 5 -->
                 <div class="route-card">
                     <div class="route-icon">✨</div>
                     <h4>Route 5: Irresistible Environments</h4>
-                    <p>The wheel or frame formed when Routes 1 through 4 work together seamlessly.</p>
+                    <p>Ever notice guests miss the message because of noisy distractions? Irresistible Environments sharpens your spaces and brand so people lean in before they even sit down.</p>
                 </div>
 
                 <!-- Route 6 -->
                 <div class="route-card">
                     <div class="route-icon">🔄</div>
                     <h4>Route 6: Anticipating Transitions</h4>
-                    <p>The outer rubber that handles change and turning points, like COTW growing from 8 groups in India in 2019 to 32 global and 120 national groups today.</p>
+                    <p>Ever watch a great hire or volunteer stall out on day one? Anticipating Transitions maps out first days, check-ins, and exits so nobody gets left at the bus stop.</p>
                 </div>
 
             </div>
@@ -394,21 +418,35 @@
                 <h2>You build a vision-centered culture where everyone knows their seat on the bus and moves together.</h2>
             </div>
 
-            <!-- Call to Action Buttons -->
-            <div class="cta-container" id="contact">
+            <!-- Bottom of Page Close & Assessment Actions -->
+            <div class="cta-container" id="assessments">
                 <p class="subheading">Take The Next Step</p>
-                <h3>Start Building Your Culture</h3>
-                <div class="cta-buttons">
-                    <!-- Primary CTA: Email Request for Culture Assessment -->
-                    <a href="mailto:your-email@culturebus.com?subject=Request%20Culture%20Assessment&body=Hi%20Culturebus%20Team,%20I%20would%20like%20to%20request%20a%20copy%20of%20the%20Culture%20Assessment." class="btn-cta-primary">
-                        Take the Culture Assessment
-                    </a>
-                    
-                    <!-- Secondary CTA: Direct Link to Relational Equity Assessment -->
-                    <a href="https://your-assessment-link.com" target="_blank" class="btn-cta-secondary">
-                        Take the Relational Equity Assessment
-                    </a>
+                <h3>Start Your Culture Journey</h3>
+                
+                <div class="assessment-grid">
+                    <!-- Relational Equity Assessment Card -->
+                    <div class="assessment-card">
+                        <div>
+                            <h4>Relational Equity Assessment</h4>
+                            <p>Start with your own fit, then invite your leaders to see how you connect.</p>
+                        </div>
+                        <a href="[suspicious link removed]" target="_blank" class="btn-cta-secondary" style="text-align: center;">
+                            Take Assessment
+                        </a>
+                    </div>
+
+                    <!-- Team Culture Assessment Card -->
+                    <div class="assessment-card" style="border-color: var(--accent-orange); background-color: #fffdf9;">
+                        <div>
+                            <h4>Team Culture Assessment</h4>
+                            <p>Take the 28-question team checkup next to spot gaps and pick your first Route.</p>
+                        </div>
+                        <a href="mailto:your-email@culturebus.com?subject=Request%20Team%20Culture%20Assessment&body=Hi%20Culturebus%20Team,%20I%20would%20like%20to%20receive%20the%2028-question%20Team%20Culture%20Assessment." class="btn-cta-primary" style="text-align: center;">
+                            Request Assessment
+                        </a>
+                    </div>
                 </div>
+
             </div>
 
         </section>
