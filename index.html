@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Culturebus</title>
     
     <!-- Google Fonts: Bitter (700) & Montserrat / Gotham Fallback (400, 700) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
             padding: 0;
         }
 
-        /* Body Copy: Gotham Book (or Montserrat Regular) */
+        /* Body Copy: Gotham Book (or Montserrat Regular fallback) */
         body {
             font-family: 'Gotham', 'Gotham Book', 'Montserrat', sans-serif;
             font-weight: 400;
@@ -55,18 +55,16 @@
         /* Header Navigation */
         header {
             background-color: var(--deep-teal);
-            padding: 1.2rem 2rem;
+            padding: 1rem 2rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        .logo {
-            font-family: 'Bitter', serif;
-            font-weight: 700;
-            font-size: 1.5rem;
-            color: #ffffff;
-            text-decoration: none;
+        .logo-img {
+            height: 45px;
+            width: auto;
+            display: block;
         }
 
         nav a {
@@ -88,7 +86,7 @@
         .hero {
             background-color: var(--primary-teal);
             color: #ffffff;
-            padding: 4rem 2rem;
+            padding: 5rem 2rem;
             text-align: center;
         }
 
@@ -145,36 +143,51 @@
 </head>
 <body>
 
-    <!-- Header Navigation -->
+    <!-- Header Navigation with White Logo -->
     <header>
-        <a href="#" class="logo">BRAND LOGO</a>
+        <a href="#">
+            <img src="culturebus.w.horizontal.png" alt="Culturebus Logo" class="logo-img">
+        </a>
         <nav>
             <a href="#about">About</a>
-            <a href="#services">Services</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#schedule">Schedule</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
-        <p class="subheading" style="color: var(--accent-orange);">Welcome To Our Site</p>
-        <h1>Your Main Headline Goes Here</h1>
-        <p>This paragraph uses Gotham Book to share your primary intro or mission statement in a clean, readable layout.</p>
+        <p class="subheading" style="color: var(--accent-orange);">Welcome To Culturebus</p>
+        <h1>Discover Local Culture & Arts</h1>
+        <p>Connecting people with rich cultural experiences, local arts, and community heritage.</p>
         <a href="#contact" class="btn-cta">Get In Touch</a>
     </section>
 
-    <!-- Main Content -->
+    <!-- Main Content Sections -->
     <main class="container">
         <section id="about" class="section">
             <p class="subheading">Who We Are</p>
-            <h2>About Our Brand</h2>
-            <p>Replace this text with your specific body content. Headings automatically format in Bitter Bold, sub-headlines render in uppercase Gotham Bold, and body text stays clear in Gotham Book.</p>
+            <h2>About Culturebus</h2>
+            <p>Culturebus brings cultural journeys directly to the community. Replace this text with your specific mission statement, background, or story.</p>
+        </section>
+
+        <section id="experiences" class="section">
+            <p class="subheading">What We Offer</p>
+            <h2>Our Experiences</h2>
+            <p>Details about upcoming tours, events, workshops, or community outings go here.</p>
+        </section>
+
+        <section id="contact" class="section">
+            <p class="subheading">Get Connected</p>
+            <h2>Contact Us</h2>
+            <p>Reach out to learn more or join our next journey.</p>
         </section>
     </main>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 My Brand. All rights reserved.</p>
+        <p>&copy; 2026 Culturebus. All rights reserved.</p>
     </footer>
 
 </body>
