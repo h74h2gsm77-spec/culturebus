@@ -41,11 +41,11 @@
             background-color: var(--bg-light);
         }
 
-        h1, h2, h3, h4 {
+        h1, h2, h3, h4, h5 {
             font-family: 'Bitter', serif;
             font-weight: 700;
             color: var(--deep-teal);
-            margin-bottom: 1rem;
+            margin-bottom: 0.8rem;
         }
 
         .subheading {
@@ -145,7 +145,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 0.9rem 2rem;
+            padding: 0.95rem 2rem;
             border-radius: 4px;
             text-decoration: none;
             font-size: 0.95rem;
@@ -222,7 +222,7 @@
             color: var(--deep-teal);
         }
 
-        /* Ranking Matrix Table */
+        /* Ranking Table */
         .ranking-table {
             width: 100%;
             border-collapse: collapse;
@@ -300,7 +300,7 @@
             display: block;
         }
 
-        /* Results Dashboard & Animated Bar Graph */
+        /* Results Dashboard & Bar Graph */
         #preview-results {
             display: none;
             margin-top: 2rem;
@@ -359,37 +359,87 @@
         .bar-fill.green { background-color: var(--disc-green); }
         .bar-fill.blue { background-color: var(--disc-blue); }
 
-        .color-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-            gap: 1.2rem;
-            margin: 1.5rem 0 2rem 0;
-        }
-
-        .color-card {
+        /* Teaser Card & Lead Form */
+        .teaser-card {
             background: var(--white);
-            border-radius: 8px;
-            padding: 1.2rem 1rem;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-radius: 10px;
+            padding: 2rem 1.8rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-top: 2rem;
+            text-align: left;
+            border-top: 4px solid var(--accent-orange);
         }
 
-        .color-card.red { border-top: 5px solid var(--disc-red); }
-        .color-card.yellow { border-top: 5px solid var(--disc-yellow); }
-        .color-card.green { border-top: 5px solid var(--disc-green); }
-        .color-card.blue { border-top: 5px solid var(--disc-blue); }
+        .teaser-card h4 {
+            font-size: 1.3rem;
+            color: var(--deep-teal);
+            margin-bottom: 0.6rem;
+        }
 
-        .color-card h5 {
+        .teaser-text {
+            color: #4a5568;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            margin-bottom: 1.5rem;
+        }
+
+        .lock-callout {
+            background-color: #fff8f0;
+            border-left: 4px solid var(--accent-orange);
+            padding: 1.2rem 1.4rem;
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 1.8rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .lock-callout .lock-icon {
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+
+        .lock-callout p {
+            font-size: 0.95rem;
+            color: #742a2a;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .lead-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .form-group label {
             font-family: 'Gotham', 'Montserrat', sans-serif;
-            text-transform: uppercase;
+            font-weight: 700;
             font-size: 0.85rem;
-            letter-spacing: 1px;
-            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--text-dark);
         }
 
-        .color-card .score-num {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--text-dark);
+        .form-group input {
+            padding: 0.85rem 1rem;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            font-size: 0.98rem;
+            font-family: inherit;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary-teal);
+            box-shadow: 0 0 0 3px rgba(17, 172, 157, 0.15);
         }
 
         footer {
@@ -819,22 +869,22 @@
 
             </div>
 
-            <!-- Results Box with Interactive Bar Graph -->
+            <!-- Results Box with Animated Bar Graph & Teaser Form -->
             <div id="preview-results">
                 <p class="subheading" style="color: var(--primary-teal);">Relational Equity Profile</p>
-                <h3>Your Color Profile Results</h3>
+                <h3>Your Color Energy Distribution</h3>
                 <p style="color: #4a5568; max-width: 650px; margin: 0.5rem auto 1.5rem auto;">
-                    Here is your personal color breakdown based on your assessment responses:
+                    Here is your personal color ratio calculated from your assessment responses:
                 </p>
 
-                <!-- Interactive Animated Bar Graph -->
+                <!-- Color-Only Animated Bar Graph -->
                 <div class="bar-graph-container">
-                    <h4 style="margin-bottom: 1.5rem; color: var(--deep-teal);">Color Energy Breakdown</h4>
+                    <h4 style="margin-bottom: 1.5rem; color: var(--deep-teal);">Color Breakdown</h4>
                     
                     <!-- Red Bar -->
                     <div class="bar-row">
                         <div class="bar-label" style="color: var(--disc-red);">
-                            <span>Red (Direct)</span>
+                            <span>Red</span>
                             <span id="bar-num-D">0 pts (0%)</span>
                         </div>
                         <div class="bar-track">
@@ -845,7 +895,7 @@
                     <!-- Yellow Bar -->
                     <div class="bar-row">
                         <div class="bar-label" style="color: var(--disc-yellow);">
-                            <span>Yellow (Spirited)</span>
+                            <span>Yellow</span>
                             <span id="bar-num-I">0 pts (0%)</span>
                         </div>
                         <div class="bar-track">
@@ -856,7 +906,7 @@
                     <!-- Green Bar -->
                     <div class="bar-row">
                         <div class="bar-label" style="color: var(--disc-green);">
-                            <span>Green (Considerate)</span>
+                            <span>Green</span>
                             <span id="bar-num-S">0 pts (0%)</span>
                         </div>
                         <div class="bar-track">
@@ -867,7 +917,7 @@
                     <!-- Blue Bar -->
                     <div class="bar-row">
                         <div class="bar-label" style="color: var(--disc-blue);">
-                            <span>Blue (Systematic)</span>
+                            <span>Blue</span>
                             <span id="bar-num-C">0 pts (0%)</span>
                         </div>
                         <div class="bar-track">
@@ -876,24 +926,43 @@
                     </div>
                 </div>
 
-                <!-- Color Score Cards Grid -->
-                <div class="color-grid">
-                    <div class="color-card red">
-                        <h5 style="color: var(--disc-red);">Red (Direct)</h5>
-                        <div class="score-num" id="score-D">0</div>
+                <!-- Mystery Teaser & Lead Capture Card -->
+                <div class="teaser-card">
+                    <h4>What Does Your Color Ratio Reveal About You?</h4>
+                    <p class="teaser-text">
+                        Every leader operates with a unique blend of Red, Yellow, Green, and Blue energies. Your ratio holds the key to how you handle high-pressure decisions, resolve team conflict, and build trust with those around you.
+                    </p>
+                    
+                    <div class="lock-callout">
+                        <span class="lock-icon">🔒</span>
+                        <p><strong>Unlock Your Complete Relational Equity Profile</strong><br>
+                        Enter your details below to receive your comprehensive profile breakdown, team dynamic analysis, and personalized coaching guide delivered directly to your inbox.</p>
                     </div>
-                    <div class="color-card yellow">
-                        <h5 style="color: var(--disc-yellow);">Yellow (Spirited)</h5>
-                        <div class="score-num" id="score-I">0</div>
-                    </div>
-                    <div class="color-card green">
-                        <h5 style="color: var(--disc-green);">Green (Considerate)</h5>
-                        <div class="score-num" id="score-S">0</div>
-                    </div>
-                    <div class="color-card blue">
-                        <h5 style="color: var(--disc-blue);">Blue (Systematic)</h5>
-                        <div class="score-num" id="score-C">0</div>
-                    </div>
+
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="lead-form">
+                        <!-- Hidden score values automatically passed to email -->
+                        <input type="hidden" name="Red_Score" id="hidden-score-D">
+                        <input type="hidden" name="Yellow_Score" id="hidden-score-I">
+                        <input type="hidden" name="Green_Score" id="hidden-score-S">
+                        <input type="hidden" name="Blue_Score" id="hidden-score-C">
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name *</label>
+                            <input type="text" id="full-name" name="Full Name" required placeholder="e.g. Sarah Johnson">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="Email" required placeholder="e.g. sarah@church.org">
+                        </div>
+                        <div class="form-group">
+                            <label for="organization">Ministry / Organization Name *</label>
+                            <input type="text" id="organization" name="Organization" required placeholder="e.g. Grace Community Church">
+                        </div>
+
+                        <button type="submit" class="btn-cta-primary" style="width: 100%; margin-top: 0.8rem; font-size: 1.05rem;">
+                            📩 Send Me My Full Profile & Team Guide
+                        </button>
+                    </form>
                 </div>
 
             </div>
@@ -984,7 +1053,6 @@
                 }
             }
 
-            // Max possible score for 6 questions preview (6 x 4 = 24 points max)
             const maxPoints = totalPreviewQuestions * 4;
 
             const pctD = Math.round((totals.D / maxPoints) * 100);
@@ -993,18 +1061,18 @@
             const pctC = Math.round((totals.C / maxPoints) * 100);
 
             document.getElementById('quiz-section').style.display = 'none';
-            
-            // Set numerical scores
-            document.getElementById('score-D').innerText = totals.D;
-            document.getElementById('score-I').innerText = totals.I;
-            document.getElementById('score-S').innerText = totals.S;
-            document.getElementById('score-C').innerText = totals.C;
 
-            // Set Bar Graph Labels
+            // Set Bar Graph Text Labels
             document.getElementById('bar-num-D').innerText = `${totals.D} pts (${pctD}%)`;
             document.getElementById('bar-num-I').innerText = `${totals.I} pts (${pctI}%)`;
             document.getElementById('bar-num-S').innerText = `${totals.S} pts (${pctS}%)`;
             document.getElementById('bar-num-C').innerText = `${totals.C} pts (${pctC}%)`;
+
+            // Populate Hidden Inputs for Formspree Email Submission
+            document.getElementById('hidden-score-D').value = `Red: ${totals.D} pts (${pctD}%)`;
+            document.getElementById('hidden-score-I').value = `Yellow: ${totals.I} pts (${pctI}%)`;
+            document.getElementById('hidden-score-S').value = `Green: ${totals.S} pts (${pctS}%)`;
+            document.getElementById('hidden-score-C').value = `Blue: ${totals.C} pts (${pctC}%)`;
 
             const resultsBox = document.getElementById('preview-results');
             resultsBox.style.display = 'block';
