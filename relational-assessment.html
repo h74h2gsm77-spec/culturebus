@@ -114,10 +114,25 @@
             margin-bottom: 3rem;
         }
 
-        .intro-text p {
-            font-size: 1.05rem;
-            color: #4a5568;
+        /* StoryBrand Framework Intro Layout */
+        .story-block {
             margin-bottom: 1.5rem;
+        }
+
+        .story-block h4 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 0.3rem;
+        }
+
+        .story-block.problem h4 { color: var(--disc-red); }
+        .story-block.answer h4 { color: var(--primary-teal); }
+        .story-block.result h4 { color: var(--disc-green); }
+
+        .story-block p {
+            font-size: 1.02rem;
+            color: #4a5568;
             line-height: 1.7;
         }
 
@@ -359,11 +374,11 @@
         .bar-fill.green { background-color: var(--disc-green); }
         .bar-fill.blue { background-color: var(--disc-blue); }
 
-        /* Teaser Card & Lead Form */
+        /* StoryBrand Teaser Card & Lead Form */
         .teaser-card {
             background: var(--white);
             border-radius: 10px;
-            padding: 2rem 1.8rem;
+            padding: 2.2rem 2rem;
             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             margin-top: 2rem;
             text-align: left;
@@ -371,16 +386,32 @@
         }
 
         .teaser-card h4 {
-            font-size: 1.3rem;
+            font-size: 1.35rem;
             color: var(--deep-teal);
-            margin-bottom: 0.6rem;
+            margin-bottom: 1.2rem;
         }
 
-        .teaser-text {
-            color: #4a5568;
+        .story-step {
+            margin-bottom: 1.2rem;
+        }
+
+        .story-step strong {
+            display: block;
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 0.2rem;
+        }
+
+        .story-step.step-problem strong { color: var(--disc-red); }
+        .story-step.step-answer strong { color: var(--primary-teal); }
+        .story-step.step-result strong { color: var(--disc-green); }
+
+        .story-step p {
             font-size: 0.98rem;
+            color: #4a5568;
             line-height: 1.65;
-            margin-bottom: 1.5rem;
         }
 
         .lock-callout {
@@ -388,7 +419,7 @@
             border-left: 4px solid var(--accent-orange);
             padding: 1.2rem 1.4rem;
             border-radius: 0 6px 6px 0;
-            margin-bottom: 1.8rem;
+            margin: 1.8rem 0;
             display: flex;
             align-items: flex-start;
             gap: 1rem;
@@ -486,20 +517,34 @@
         
         <div class="content-card">
             
+            <!-- StoryBrand Structured Introduction -->
             <div class="intro-text">
-                <p>It's empowering to know what makes you uniquely you, but what's even more powerful is understanding those around you.</p>
                 
-                <div class="highlight-box">
-                    <p>Why? Because the key to achieving anything great lies in being good at responding, relating, and influencing others.</p>
+                <!-- Problem -->
+                <div class="story-block problem">
+                    <h4>The Problem</h4>
+                    <p>Every leader faces the same frustration: what motivates one team member completely turns off another. When miscommunication occurs, projects stall, trust breaks down, and leaders struggle to get everyone pulling in the same direction.</p>
                 </div>
 
-                <p>This assessment is more than just discovering yourself; it's a journey into understanding your strengths and the strengths of those you interact with.</p>
-                
-                <p>With 15 questions, the Relational Equity Assessment® will only take 15-20 minutes of your time. So, kick back, be honest with yourself – there are no right or wrong answers here.</p>
-                
-                <p>Consider inviting someone you know to join you in taking the Relational Equity Assessment®. Embrace the shared experience of self-discovery and growth together.</p>
-                
-                <p>Once you're done, we will provide you a Relational Equity Profile. Ask others to join you in taking it and get coaching through interactive activities to grow your team culture.</p>
+                <!-- Answer -->
+                <div class="story-block answer">
+                    <h4>The Answer</h4>
+                    <p>The <strong>Relational Equity Assessment®</strong> is a 15-minute tool designed to map your unique blend of Red, Yellow, Green, and Blue color energies—giving you clear, actionable insight into how you and your team naturally react, communicate, and lead under pressure.</p>
+                </div>
+
+                <!-- End Result -->
+                <div class="story-block result">
+                    <h4>The End Result</h4>
+                    <p>You’ll gain the exact clarity needed to adapt your style, serve your people where they are, and build a high-trust team culture that reaches its goals together.</p>
+                </div>
+
+                <div class="highlight-box">
+                    <p>The key to achieving anything great lies in being good at responding, relating, and influencing others.</p>
+                </div>
+
+                <p style="font-size: 0.95rem; color: #718096; text-align: center;">
+                    Takes only 15–20 minutes • 15 questions • Relax, there are no right or wrong answers!
+                </p>
             </div>
 
             <!-- Start Button -->
@@ -869,78 +914,105 @@
 
             </div>
 
-            <!-- Results Box with Animated Bar Graph & Teaser Form -->
+            <!-- Results Box with Pie Chart & StoryBrand Teaser Box -->
             <div id="preview-results">
                 <p class="subheading" style="color: var(--primary-teal);">Relational Equity Profile</p>
-                <h3>Your Color Energy Distribution</h3>
+                <h3>Your Color Blend</h3>
                 <p style="color: #4a5568; max-width: 650px; margin: 0.5rem auto 1.5rem auto;">
                     Here is your personal color ratio calculated from your assessment responses:
                 </p>
 
-                <!-- Color-Only Animated Bar Graph -->
-                <div class="bar-graph-container">
-                    <h4 style="margin-bottom: 1.5rem; color: var(--deep-teal);">Color Breakdown</h4>
+                <!-- Visual Dashboard Grid: Pie Chart + Bar Breakdown -->
+                <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; justify-content: center; background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin: 2rem 0; text-align: left;">
                     
-                    <!-- Red Bar -->
-                    <div class="bar-row">
-                        <div class="bar-label" style="color: var(--disc-red);">
-                            <span>Red</span>
-                            <span id="bar-num-D">0 pts (0%)</span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill red" id="bar-fill-D"></div>
-                        </div>
+                    <!-- Dynamic Conic Gradient Pie Chart Wheel -->
+                    <div style="text-align: center;">
+                        <div id="pie-chart" style="width: 180px; height: 180px; border-radius: 50%; background: #edf2f7; transition: background 1s ease-in-out; margin: 0 auto; box-shadow: 0 4px 10px rgba(0,0,0,0.1);"></div>
+                        <p style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--deep-teal); margin-top: 0.8rem;">Color Ratio Wheel</p>
                     </div>
 
-                    <!-- Yellow Bar -->
-                    <div class="bar-row">
-                        <div class="bar-label" style="color: var(--disc-yellow);">
-                            <span>Yellow</span>
-                            <span id="bar-num-I">0 pts (0%)</span>
+                    <!-- Horizontal Bar Graph Breakdown -->
+                    <div class="bar-graph-container" style="flex: 1; min-width: 280px; margin: 0; box-shadow: none; padding: 0;">
+                        
+                        <!-- Red Bar -->
+                        <div class="bar-row">
+                            <div class="bar-label" style="color: var(--disc-red);">
+                                <span>Red</span>
+                                <span id="bar-num-D">0 pts (0%)</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill red" id="bar-fill-D"></div>
+                            </div>
                         </div>
-                        <div class="bar-track">
-                            <div class="bar-fill yellow" id="bar-fill-I"></div>
+
+                        <!-- Yellow Bar -->
+                        <div class="bar-row">
+                            <div class="bar-label" style="color: var(--disc-yellow);">
+                                <span>Yellow</span>
+                                <span id="bar-num-I">0 pts (0%)</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill yellow" id="bar-fill-I"></div>
+                            </div>
                         </div>
+
+                        <!-- Green Bar -->
+                        <div class="bar-row">
+                            <div class="bar-label" style="color: var(--disc-green);">
+                                <span>Green</span>
+                                <span id="bar-num-S">0 pts (0%)</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill green" id="bar-fill-S"></div>
+                            </div>
+                        </div>
+
+                        <!-- Blue Bar -->
+                        <div class="bar-row">
+                            <div class="bar-label" style="color: var(--disc-blue);">
+                                <span>Blue</span>
+                                <span id="bar-num-C">0 pts (0%)</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill blue" id="bar-fill-C"></div>
+                            </div>
+                        </div>
+
                     </div>
 
-                    <!-- Green Bar -->
-                    <div class="bar-row">
-                        <div class="bar-label" style="color: var(--disc-green);">
-                            <span>Green</span>
-                            <span id="bar-num-S">0 pts (0%)</span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill green" id="bar-fill-S"></div>
-                        </div>
-                    </div>
-
-                    <!-- Blue Bar -->
-                    <div class="bar-row">
-                        <div class="bar-label" style="color: var(--disc-blue);">
-                            <span>Blue</span>
-                            <span id="bar-num-C">0 pts (0%)</span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill blue" id="bar-fill-C"></div>
-                        </div>
-                    </div>
                 </div>
 
-                <!-- Mystery Teaser & Lead Capture Card -->
+                <!-- StoryBrand Teaser & Lead Form Card -->
                 <div class="teaser-card">
-                    <h4>What Does Your Color Ratio Reveal About You?</h4>
-                    <p class="teaser-text">
-                        Every leader operates with a unique blend of Red, Yellow, Green, and Blue energies. Your ratio holds the key to how you handle high-pressure decisions, resolve team conflict, and build trust with those around you.
-                    </p>
+                    <h4>Transform Team Tension Into Relational Equity</h4>
+                    
+                    <!-- Problem -->
+                    <div class="story-step step-problem">
+                        <strong>The Problem:</strong>
+                        <p>When high-stakes moments or "fires" hit your organization, everyone reacts differently under pressure. Reds demand immediate action, Yellows rally the room with vision, Blues check the protocol manual, and Greens focus on keeping the peace. Without a framework, teams misread these styles, creating friction and miscommunication.</p>
+                    </div>
+
+                    <!-- Answer -->
+                    <div class="story-step step-answer">
+                        <strong>The Answer:</strong>
+                        <p>Your complete <em>Relational Equity Profile & Team Guide</em> breaks down your exact color ratio and delivers real-world scenario playbooks on how to adapt your style for every personality type.</p>
+                    </div>
+
+                    <!-- End Result -->
+                    <div class="story-step step-result">
+                        <strong>The End Result:</strong>
+                        <p>You’ll know exactly how to meet people where they are—knowing when to be brief with a Red, detailed with a Blue, engaging with a Yellow, or supportive with a Green—turning team tension into lasting trust and shared success.</p>
+                    </div>
                     
                     <div class="lock-callout">
                         <span class="lock-icon">🔒</span>
-                        <p><strong>Unlock Your Complete Relational Equity Profile</strong><br>
-                        Enter your details below to receive your comprehensive profile breakdown, team dynamic analysis, and personalized coaching guide delivered directly to your inbox.</p>
+                        <p><strong>Unlock Your Complete Relational Equity Profile & Team Guide</strong><br>
+                        Enter your details below to receive your full score breakdown, scenario guides, and practical coaching tools delivered directly to your inbox.</p>
                     </div>
 
+                    <!-- Formspree Lead Form -->
                     <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="lead-form">
-                        <!-- Hidden score values automatically passed to email -->
+                        <!-- Hidden score values automatically sent to Formspree -->
                         <input type="hidden" name="Red_Score" id="hidden-score-D">
                         <input type="hidden" name="Yellow_Score" id="hidden-score-I">
                         <input type="hidden" name="Green_Score" id="hidden-score-S">
@@ -976,7 +1048,7 @@
         <p>&copy; 2026 Culturebus. All rights reserved.</p>
     </footer>
 
-    <!-- Interactive Navigation & Bar Graph Script -->
+    <!-- Interactive Navigation, Pie Chart & Bar Graph Script -->
     <script>
         const totalPreviewQuestions = 6;
         let currentStep = 1;
@@ -1053,12 +1125,22 @@
                 }
             }
 
+            const grandTotal = totals.D + totals.I + totals.S + totals.C;
             const maxPoints = totalPreviewQuestions * 4;
 
             const pctD = Math.round((totals.D / maxPoints) * 100);
             const pctI = Math.round((totals.I / maxPoints) * 100);
             const pctS = Math.round((totals.S / maxPoints) * 100);
             const pctC = Math.round((totals.C / maxPoints) * 100);
+
+            // Angles for Conic Gradient Pie Chart (360 degrees total)
+            const degD = (totals.D / grandTotal) * 360;
+            const degI = (totals.I / grandTotal) * 360;
+            const degS = (totals.S / grandTotal) * 360;
+
+            const stop1 = degD;
+            const stop2 = stop1 + degI;
+            const stop3 = stop2 + degS;
 
             document.getElementById('quiz-section').style.display = 'none';
 
@@ -1068,7 +1150,7 @@
             document.getElementById('bar-num-S').innerText = `${totals.S} pts (${pctS}%)`;
             document.getElementById('bar-num-C').innerText = `${totals.C} pts (${pctC}%)`;
 
-            // Populate Hidden Inputs for Formspree Email Submission
+            // Populate Hidden Inputs for Formspree Submission
             document.getElementById('hidden-score-D').value = `Red: ${totals.D} pts (${pctD}%)`;
             document.getElementById('hidden-score-I').value = `Yellow: ${totals.I} pts (${pctI}%)`;
             document.getElementById('hidden-score-S').value = `Green: ${totals.S} pts (${pctS}%)`;
@@ -1078,13 +1160,16 @@
             resultsBox.style.display = 'block';
             resultsBox.scrollIntoView({ behavior: 'smooth' });
 
-            // Animate bar graph widths
+            // Animate Pie Chart Wheel & Bar Graph Widths
             setTimeout(() => {
+                document.getElementById('pie-chart').style.background = 
+                    `conic-gradient(var(--disc-red) 0deg ${stop1}deg, var(--disc-yellow) ${stop1}deg ${stop2}deg, var(--disc-green) ${stop2}deg ${stop3}deg, var(--disc-blue) ${stop3}deg 360deg)`;
+
                 document.getElementById('bar-fill-D').style.width = pctD + '%';
                 document.getElementById('bar-fill-I').style.width = pctI + '%';
                 document.getElementById('bar-fill-S').style.width = pctS + '%';
                 document.getElementById('bar-fill-C').style.width = pctC + '%';
-            }, 100);
+            }, 150);
         }
     </script>
 
