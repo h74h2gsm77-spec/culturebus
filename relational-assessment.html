@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relational Equity Assessment - Culturebus</title>
+    
+    <!-- Google Fonts: Bitter (700) & Montserrat / Gotham Fallback (400, 700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-teal: #11ac9d;
+            --deep-teal: #006f71;
+            --accent-orange: #faa63f;
+            --bg-light: #f8f9fa;
+            --text-dark: #2d3748;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Body Copy */
+        body {
+            font-family: 'Gotham', 'Gotham Book', 'Montserrat', sans-serif;
+            font-weight: 400;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+        }
+
+        /* Major Headlines */
+        h1, h2, h3 {
+            font-family: 'Bitter', serif;
+            font-weight: 700;
+            color: var(--deep-teal);
+            margin-bottom: 1rem;
+        }
+
+        /* Sub Headlines */
+        .subheading {
+            font-family: 'Gotham', 'Gotham Bold', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--primary-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Header Navigation */
+        header {
+            background-color: var(--deep-teal);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-img {
+            height: 45px;
+            width: auto;
+            display: block;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background-color: var(--primary-teal);
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            max-width: 800px;
+            margin: 0 auto 1rem auto;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 850px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .content-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 3rem;
+        }
+
+        .intro-text p {
+            font-size: 1.05rem;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .highlight-box {
+            background-color: #f0fdfa;
+            border-left: 5px solid var(--primary-teal);
+            padding: 1.5rem 1.8rem;
+            border-radius: 0 8px 8px 0;
+            margin: 2rem 0;
+        }
+
+        .highlight-box p {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--deep-teal);
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* CTA Button */
+        .btn-cta-primary {
+            display: inline-block;
+            background-color: var(--accent-orange);
+            color: var(--white);
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 1rem 2.2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: background 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn-cta-primary:hover {
+            background-color: #e59530;
+            transform: translateY(-2px);
+        }
+
+        .cta-wrapper {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-teal);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <a href="index.html">
+            <img src="culturebus.w.horizontal.png" alt="Culturebus Logo" class="logo-img">
+        </a>
+        <nav>
+            <a href="index.html#framework">Framework</a>
+            <a href="index.html#assessments">Assessments</a>
+            <a href="index.html#assessments">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <p class="subheading" style="color: var(--accent-orange);">Self-Discovery & Growth</p>
+        <h1>Welcome to the Relational Equity Assessment</h1>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div class="content-card">
+            
+            <div class="intro-text">
+                <p>It's empowering to know what makes you uniquely you, but what's even more powerful is understanding those around you.</p>
+                
+                <div class="highlight-box">
+                    <p>Why? Because the key to achieving anything great lies in being good at responding, relating, and influencing others.</p>
+                </div>
+
+                <p>This assessment is more than just discovering yourself; it's a journey into understanding your strengths and the strengths of those you interact with.</p>
+                
+                <p>With 15 questions, the Relational Equity Assessment® will only take 15-20 minutes of your time. So, kick back, be honest with yourself – there are no right or wrong answers here.</p>
+                
+                <p>Consider inviting someone you know to join you in taking the Relational Equity Assessment®. Embrace the shared experience of self-discovery and growth together.</p>
+                
+                <p>Once you're done, we will provide you a Relational Equity Profile. Ask others to join you in taking it and get coaching through interactive activities to grow your team culture.</p>
+            </div>
+
+            <!-- Start Assessment Action -->
+            <div class="cta-wrapper">
+                <a href="https://forms.gle/7pPRynHYVHiYeFoh8" target="_blank" rel="noopener" class="btn-cta-primary">
+                    Begin 15-Question Assessment
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Culturebus. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
