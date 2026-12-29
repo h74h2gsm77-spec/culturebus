@@ -292,7 +292,6 @@
             align-items: center;
         }
 
-        /* Question Step Block Display */
         .question-block {
             display: none;
         }
@@ -301,7 +300,7 @@
             display: block;
         }
 
-        /* Preview Results Dashboard */
+        /* Results Dashboard & Animated Bar Graph */
         #preview-results {
             display: none;
             margin-top: 2rem;
@@ -312,11 +311,59 @@
             text-align: center;
         }
 
+        .bar-graph-container {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 1.8rem 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            margin: 2rem 0;
+            text-align: left;
+        }
+
+        .bar-row {
+            margin-bottom: 1.3rem;
+        }
+
+        .bar-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.4rem;
+        }
+
+        .bar-track {
+            background-color: #edf2f7;
+            border-radius: 20px;
+            height: 22px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 20px;
+            width: 0%;
+            transition: width 1.2s ease-in-out;
+        }
+
+        .bar-fill.red { background-color: var(--disc-red); }
+        .bar-fill.yellow { background-color: var(--disc-yellow); }
+        .bar-fill.green { background-color: var(--disc-green); }
+        .bar-fill.blue { background-color: var(--disc-blue); }
+
         .color-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
             gap: 1.2rem;
-            margin: 2rem 0;
+            margin: 1.5rem 0 2rem 0;
         }
 
         .color-card {
@@ -415,20 +462,18 @@
             <!-- Interactive Quiz Section -->
             <div id="quiz-section">
                 
-                <!-- Encouragement Reminder -->
                 <div class="encouragement-note">
                     Relax and be objective about yourself – there are no right or wrong answers.
                 </div>
 
-                <!-- Validation Warning Popup -->
                 <div class="validation-warning" id="error-box">
                     ⚠️ Please ensure each rank (MOST, 2nd MOST, 3rd MOST, LEAST) is selected exactly once before continuing.
                 </div>
 
-                <!-- ================= QUESTION 1 ================= -->
+                <!-- QUESTION 1 -->
                 <div class="question-block active" id="q-block-1">
                     <div class="question-header">
-                        <p class="question-number" id="progress-1">Question 1 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 1 of 6 (Preview Build)</p>
                         <h3 class="question-title">When I am at work I prefer to be seen as:</h3>
                     </div>
                     <form id="q1-form">
@@ -482,7 +527,7 @@
                     </form>
                 </div>
 
-                <!-- ================= QUESTION 2 ================= -->
+                <!-- QUESTION 2 -->
                 <div class="question-block" id="q-block-2">
                     <div class="question-header">
                         <p class="question-number">Question 2 of 6 (Preview Build)</p>
@@ -540,7 +585,7 @@
                     </form>
                 </div>
 
-                <!-- ================= QUESTION 3 ================= -->
+                <!-- QUESTION 3 -->
                 <div class="question-block" id="q-block-3">
                     <div class="question-header">
                         <p class="question-number">Question 3 of 6 (Preview Build)</p>
@@ -598,7 +643,7 @@
                     </form>
                 </div>
 
-                <!-- ================= QUESTION 4 ================= -->
+                <!-- QUESTION 4 -->
                 <div class="question-block" id="q-block-4">
                     <div class="question-header">
                         <p class="question-number">Question 4 of 6 (Preview Build)</p>
@@ -656,7 +701,7 @@
                     </form>
                 </div>
 
-                <!-- ================= QUESTION 5 ================= -->
+                <!-- QUESTION 5 -->
                 <div class="question-block" id="q-block-5">
                     <div class="question-header">
                         <p class="question-number">Question 5 of 6 (Preview Build)</p>
@@ -714,7 +759,7 @@
                     </form>
                 </div>
 
-                <!-- ================= QUESTION 6 ================= -->
+                <!-- QUESTION 6 -->
                 <div class="question-block" id="q-block-6">
                     <div class="question-header">
                         <p class="question-number">Question 6 of 6 (Preview Build)</p>
@@ -767,21 +812,71 @@
                         </p>
                         <div class="btn-nav-row">
                             <button type="button" class="btn-cta-secondary" onclick="prevQuestion(6)">&larr; Back</button>
-                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(6)">View Preview Results &rarr;</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(6)">View Results &rarr;</button>
                         </div>
                     </form>
                 </div>
 
             </div>
 
-            <!-- Preview Results Box (shown after Question 6 in this test build) -->
+            <!-- Results Box with Interactive Bar Graph -->
             <div id="preview-results">
-                <p class="subheading" style="color: var(--primary-teal);">Relational Equity Profile Preview</p>
-                <h3>6-Question Scoring Test Complete!</h3>
+                <p class="subheading" style="color: var(--primary-teal);">Relational Equity Profile</p>
+                <h3>Your Color Profile Results</h3>
                 <p style="color: #4a5568; max-width: 650px; margin: 0.5rem auto 1.5rem auto;">
-                    Here is your live color breakdown based on the first 6 questions:
+                    Here is your personal color breakdown based on your assessment responses:
                 </p>
 
+                <!-- Interactive Animated Bar Graph -->
+                <div class="bar-graph-container">
+                    <h4 style="margin-bottom: 1.5rem; color: var(--deep-teal);">Color Energy Breakdown</h4>
+                    
+                    <!-- Red Bar -->
+                    <div class="bar-row">
+                        <div class="bar-label" style="color: var(--disc-red);">
+                            <span>Red (Direct)</span>
+                            <span id="bar-num-D">0 pts (0%)</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill red" id="bar-fill-D"></div>
+                        </div>
+                    </div>
+
+                    <!-- Yellow Bar -->
+                    <div class="bar-row">
+                        <div class="bar-label" style="color: var(--disc-yellow);">
+                            <span>Yellow (Spirited)</span>
+                            <span id="bar-num-I">0 pts (0%)</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill yellow" id="bar-fill-I"></div>
+                        </div>
+                    </div>
+
+                    <!-- Green Bar -->
+                    <div class="bar-row">
+                        <div class="bar-label" style="color: var(--disc-green);">
+                            <span>Green (Considerate)</span>
+                            <span id="bar-num-S">0 pts (0%)</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill green" id="bar-fill-S"></div>
+                        </div>
+                    </div>
+
+                    <!-- Blue Bar -->
+                    <div class="bar-row">
+                        <div class="bar-label" style="color: var(--disc-blue);">
+                            <span>Blue (Systematic)</span>
+                            <span id="bar-num-C">0 pts (0%)</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill blue" id="bar-fill-C"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Score Cards Grid -->
                 <div class="color-grid">
                     <div class="color-card red">
                         <h5 style="color: var(--disc-red);">Red (Direct)</h5>
@@ -801,9 +896,6 @@
                     </div>
                 </div>
 
-                <p style="font-size: 0.95rem; color: #718096; margin-top: 1rem;">
-                    (Ready to add questions 7 through 15 whenever you're ready!)
-                </p>
             </div>
 
         </div>
@@ -815,7 +907,7 @@
         <p>&copy; 2026 Culturebus. All rights reserved.</p>
     </footer>
 
-    <!-- Interactive Navigation & Scoring Script -->
+    <!-- Interactive Navigation & Bar Graph Script -->
     <script>
         const totalPreviewQuestions = 6;
         let currentStep = 1;
@@ -836,7 +928,6 @@
             }
             document.getElementById('error-box').style.display = 'none';
             
-            // Smooth scroll to top of quiz area
             const quizArea = document.getElementById('quiz-section');
             quizArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
@@ -869,7 +960,6 @@
                 currentStep = qNum + 1;
                 showQuestion(currentStep);
             } else {
-                // Calculate and display preview score breakdown
                 calculateAndShowResults();
             }
         }
@@ -894,16 +984,39 @@
                 }
             }
 
+            // Max possible score for 6 questions preview (6 x 4 = 24 points max)
+            const maxPoints = totalPreviewQuestions * 4;
+
+            const pctD = Math.round((totals.D / maxPoints) * 100);
+            const pctI = Math.round((totals.I / maxPoints) * 100);
+            const pctS = Math.round((totals.S / maxPoints) * 100);
+            const pctC = Math.round((totals.C / maxPoints) * 100);
+
             document.getElementById('quiz-section').style.display = 'none';
             
+            // Set numerical scores
             document.getElementById('score-D').innerText = totals.D;
             document.getElementById('score-I').innerText = totals.I;
             document.getElementById('score-S').innerText = totals.S;
             document.getElementById('score-C').innerText = totals.C;
 
+            // Set Bar Graph Labels
+            document.getElementById('bar-num-D').innerText = `${totals.D} pts (${pctD}%)`;
+            document.getElementById('bar-num-I').innerText = `${totals.I} pts (${pctI}%)`;
+            document.getElementById('bar-num-S').innerText = `${totals.S} pts (${pctS}%)`;
+            document.getElementById('bar-num-C').innerText = `${totals.C} pts (${pctC}%)`;
+
             const resultsBox = document.getElementById('preview-results');
             resultsBox.style.display = 'block';
             resultsBox.scrollIntoView({ behavior: 'smooth' });
+
+            // Animate bar graph widths
+            setTimeout(() => {
+                document.getElementById('bar-fill-D').style.width = pctD + '%';
+                document.getElementById('bar-fill-I').style.width = pctI + '%';
+                document.getElementById('bar-fill-S').style.width = pctS + '%';
+                document.getElementById('bar-fill-C').style.width = pctC + '%';
+            }, 100);
         }
     </script>
 
