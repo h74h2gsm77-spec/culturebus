@@ -20,7 +20,7 @@
             --white: #ffffff;
             --error-red: #e53e3e;
 
-            /* Insights Discovery Colors */
+            /* Color Energy System */
             --disc-red: #e53e3e;
             --disc-yellow: #d69e2e;
             --disc-green: #38a169;
@@ -126,8 +126,8 @@
             margin-bottom: 0.3rem;
         }
 
-        .story-block.problem h4 { color: var(--disc-red); }
-        .story-block.answer h4 { color: var(--primary-teal); }
+        .story-block.challenge h4 { color: var(--disc-red); }
+        .story-block.guide h4 { color: var(--primary-teal); }
         .story-block.result h4 { color: var(--disc-green); }
 
         .story-block p {
@@ -520,19 +520,22 @@
             <!-- StoryBrand Structured Introduction -->
             <div class="intro-text">
                 
-                <!-- Problem -->
-                <div class="story-block problem">
-                    <h4>The Problem</h4>
+                <!-- Optional GIF or Image Icon Placeholder (Uncomment when ready) -->
+                <!-- <img src="icon.gif" alt="Assessment Icon" style="width: 75px; height: auto; display: block; margin: 0 auto 1.5rem auto;"> -->
+
+                <!-- The Challenge -->
+                <div class="story-block challenge">
+                    <h4>The Challenge</h4>
                     <p>Every leader faces the same frustration: what motivates one team member completely turns off another. When miscommunication occurs, projects stall, trust breaks down, and leaders struggle to get everyone pulling in the same direction.</p>
                 </div>
 
-                <!-- Answer -->
-                <div class="story-block answer">
-                    <h4>The Answer</h4>
-                    <p>The <strong>Relational Equity Assessment®</strong> is a 15-minute tool designed to map your unique blend of Red, Yellow, Green, and Blue color energies—giving you clear, actionable insight into how you and your team naturally react, communicate, and lead under pressure.</p>
+                <!-- A Practical Guide -->
+                <div class="story-block guide">
+                    <h4>A Practical Guide</h4>
+                    <p>The <strong>Relational Equity Assessment®</strong> provides a light, insightful tool to explore your blend of color energies. It’s designed to help you recognize how different personalities react under pressure so you can meet people where they are.</p>
                 </div>
 
-                <!-- End Result -->
+                <!-- The End Result -->
                 <div class="story-block result">
                     <h4>The End Result</h4>
                     <p>You’ll gain the exact clarity needed to adapt your style, serve your people where they are, and build a high-trust team culture that reaches its goals together.</p>
@@ -568,7 +571,7 @@
                 <!-- QUESTION 1 -->
                 <div class="question-block active" id="q-block-1">
                     <div class="question-header">
-                        <p class="question-number">Question 1 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 1 of 15</p>
                         <h3 class="question-title">When I am at work I prefer to be seen as:</h3>
                     </div>
                     <form id="q1-form">
@@ -625,7 +628,7 @@
                 <!-- QUESTION 2 -->
                 <div class="question-block" id="q-block-2">
                     <div class="question-header">
-                        <p class="question-number">Question 2 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 2 of 15</p>
                         <h3 class="question-title">I prefer to work with people who are:</h3>
                     </div>
                     <form id="q2-form">
@@ -683,7 +686,7 @@
                 <!-- QUESTION 3 -->
                 <div class="question-block" id="q-block-3">
                     <div class="question-header">
-                        <p class="question-number">Question 3 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 3 of 15</p>
                         <h3 class="question-title">I feel of most value when I can:</h3>
                     </div>
                     <form id="q3-form">
@@ -741,7 +744,7 @@
                 <!-- QUESTION 4 -->
                 <div class="question-block" id="q-block-4">
                     <div class="question-header">
-                        <p class="question-number">Question 4 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 4 of 15</p>
                         <h3 class="question-title">When people upset me I feel like:</h3>
                     </div>
                     <form id="q4-form">
@@ -799,7 +802,7 @@
                 <!-- QUESTION 5 -->
                 <div class="question-block" id="q-block-5">
                     <div class="question-header">
-                        <p class="question-number">Question 5 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 5 of 15</p>
                         <h3 class="question-title">I prefer to lead people by:</h3>
                     </div>
                     <form id="q5-form">
@@ -857,7 +860,7 @@
                 <!-- QUESTION 6 -->
                 <div class="question-block" id="q-block-6">
                     <div class="question-header">
-                        <p class="question-number">Question 6 of 6 (Preview Build)</p>
+                        <p class="question-number">Question 6 of 15</p>
                         <h3 class="question-title">I like others to see me as a person who:</h3>
                     </div>
                     <form id="q6-form">
@@ -907,7 +910,529 @@
                         </p>
                         <div class="btn-nav-row">
                             <button type="button" class="btn-cta-secondary" onclick="prevQuestion(6)">&larr; Back</button>
-                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(6)">View Results &rarr;</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(6)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 7 -->
+                <div class="question-block" id="q-block-7">
+                    <div class="question-header">
+                        <p class="question-number">Question 7 of 15</p>
+                        <h3 class="question-title">When I have an important decision to make, I like to consider:</h3>
+                    </div>
+                    <form id="q7-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">The facts that I personally have found to be correct</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">The opinions and feelings of the people closest to me</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Recommendations made by people I respect</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">The various options available, to arrive at the best alternative</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(7)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(7)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 8 -->
+                <div class="question-block" id="q-block-8">
+                    <div class="question-header">
+                        <p class="question-number">Question 8 of 15</p>
+                        <h3 class="question-title">When I am asked to help another person, I like to:</h3>
+                    </div>
+                    <form id="q8-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Take my time to observe what their situation is and then discuss what can be done</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be supportive of their situation, so that I can understand how they feel</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Discover what their problem is and then tell them what they need to do</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Confront them as quickly as possible to help them get back on track</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(8)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(8)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 9 -->
+                <div class="question-block" id="q-block-9">
+                    <div class="question-header">
+                        <p class="question-number">Question 9 of 15</p>
+                        <h3 class="question-title">Close friends would most likely describe me as:</h3>
+                    </div>
+                    <form id="q9-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Reliable, dependable, and well organized</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Trustworthy and a good friend to have when in need</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">A fun loving person who has a good personality</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Holds strong convictions and assertive, often proving to be correct</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(9)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(9)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 10 -->
+                <div class="question-block" id="q-block-10">
+                    <div class="question-header">
+                        <p class="question-number">Question 10 of 15</p>
+                        <h3 class="question-title">When I am under emotional stress:</h3>
+                    </div>
+                    <form id="q10-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">I like to withdraw to avoid the people causing me the stress</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">I become personally hurt by the thoughtless actions of other people</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">I sometimes do hurtful things that I later regret</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">I am quick to express my frustrations</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(10)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(10)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 11 -->
+                <div class="question-block" id="q-block-11">
+                    <div class="question-header">
+                        <p class="question-number">Question 11 of 15</p>
+                        <h3 class="question-title">When I meet people for the first time, I prefer to:</h3>
+                    </div>
+                    <form id="q11-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Be careful to project a favorable appearance</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be friendly, but take time to establish a relationship</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be sociable and friendly to relax them and get to know them quickly</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Authentic and true to myself, regardless of others' opinions</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(11)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(11)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 12 -->
+                <div class="question-block" id="q-block-12">
+                    <div class="question-header">
+                        <p class="question-number">Question 12 of 15</p>
+                        <h3 class="question-title">When working with other people, I like to be:</h3>
+                    </div>
+                    <form id="q12-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Accurate and well-organized</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be part of a harmonious team</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Creative and involved in a variety of activities</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">In charge (and/or) actively involved in getting the job done</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(12)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(12)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 13 -->
+                <div class="question-block" id="q-block-13">
+                    <div class="question-header">
+                        <p class="question-number">Question 13 of 15</p>
+                        <h3 class="question-title">When socializing, I prefer to:</h3>
+                    </div>
+                    <form id="q13-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Have a quiet formal dinner party with close acquaintances</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Have a relaxed, informal casual get together</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Enjoy a fast paced party with a variety of people</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be private, sharing best with only one other</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(13)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(13)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 14 -->
+                <div class="question-block" id="q-block-14">
+                    <div class="question-header">
+                        <p class="question-number">Question 14 of 15</p>
+                        <h3 class="question-title">When in a close relationship with another person, I prefer to:</h3>
+                    </div>
+                    <form id="q14-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Be discreet and proper, not openly demonstrating my feelings in front of others</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Enjoy a close, gentle association demonstrating warmth</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Show my affection openly, enjoying close contact</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Take it or leave it, as I consider it is not necessary to continually give or receive affection to prove it exists</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(14)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(14)">Next Question &rarr;</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- QUESTION 15 -->
+                <div class="question-block" id="q-block-15">
+                    <div class="question-header">
+                        <p class="question-number">Question 15 of 15</p>
+                        <h3 class="question-title">When communicating with other people, I prefer to:</h3>
+                    </div>
+                    <form id="q15-form">
+                        <table class="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                    <th>MOST</th>
+                                    <th>2nd MOST</th>
+                                    <th>3rd MOST</th>
+                                    <th>LEAST</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="statement-text">Take my time, asking them what they think about the matter</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be sensitive to their feelings about the situation</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Be open, prepared to negotiate to achieve my objectives</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                                </tr>
+                                <tr>
+                                    <td class="statement-text">Get to the point and tell them how I see the situation</td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                    <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="validation-notice">
+                            Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                        </p>
+                        <div class="btn-nav-row">
+                            <button type="button" class="btn-cta-secondary" onclick="prevQuestion(15)">&larr; Back</button>
+                            <button type="button" class="btn-cta-primary" onclick="validateAndNext(15)">View Results &rarr;</button>
                         </div>
                     </form>
                 </div>
@@ -986,19 +1511,19 @@
                 <div class="teaser-card">
                     <h4>Transform Team Tension Into Relational Equity</h4>
                     
-                    <!-- Problem -->
+                    <!-- The Challenge -->
                     <div class="story-step step-problem">
-                        <strong>The Problem:</strong>
+                        <strong>The Challenge:</strong>
                         <p>When high-stakes moments or "fires" hit your organization, everyone reacts differently under pressure. Reds demand immediate action, Yellows rally the room with vision, Blues check the protocol manual, and Greens focus on keeping the peace. Without a framework, teams misread these styles, creating friction and miscommunication.</p>
                     </div>
 
-                    <!-- Answer -->
+                    <!-- A Practical Guide -->
                     <div class="story-step step-answer">
-                        <strong>The Answer:</strong>
+                        <strong>A Practical Guide:</strong>
                         <p>Your complete <em>Relational Equity Profile & Team Guide</em> breaks down your exact color ratio and delivers real-world scenario playbooks on how to adapt your style for every personality type.</p>
                     </div>
 
-                    <!-- End Result -->
+                    <!-- The End Result -->
                     <div class="story-step step-result">
                         <strong>The End Result:</strong>
                         <p>You’ll know exactly how to meet people where they are—knowing when to be brief with a Red, detailed with a Blue, engaging with a Yellow, or supportive with a Green—turning team tension into lasting trust and shared success.</p>
@@ -1050,7 +1575,7 @@
 
     <!-- Interactive Navigation, Pie Chart & Bar Graph Script -->
     <script>
-        const totalPreviewQuestions = 6;
+        const totalPreviewQuestions = 15;
         let currentStep = 1;
 
         function startAssessment() {
@@ -1126,7 +1651,7 @@
             }
 
             const grandTotal = totals.D + totals.I + totals.S + totals.C;
-            const maxPoints = totalPreviewQuestions * 4;
+            const maxPoints = totalPreviewQuestions * 4; // 15 questions x 4 max = 60 pts max
 
             const pctD = Math.round((totals.D / maxPoints) * 100);
             const pctI = Math.round((totals.I / maxPoints) * 100);
