@@ -18,6 +18,7 @@
             --bg-light: #f8f9fa;
             --text-dark: #2d3748;
             --white: #ffffff;
+            --error-red: #e53e3e;
         }
 
         * {
@@ -26,7 +27,6 @@
             padding: 0;
         }
 
-        /* Body Copy */
         body {
             font-family: 'Gotham', 'Gotham Book', 'Montserrat', sans-serif;
             font-weight: 400;
@@ -35,15 +35,13 @@
             background-color: var(--bg-light);
         }
 
-        /* Major Headlines */
-        h1, h2, h3 {
+        h1, h2, h3, h4 {
             font-family: 'Bitter', serif;
             font-weight: 700;
             color: var(--deep-teal);
             margin-bottom: 1rem;
         }
 
-        /* Sub Headlines */
         .subheading {
             font-family: 'Gotham', 'Gotham Bold', 'Montserrat', sans-serif;
             font-weight: 700;
@@ -53,7 +51,6 @@
             margin-bottom: 0.5rem;
         }
 
-        /* Header Navigation */
         header {
             background-color: var(--deep-teal);
             padding: 1rem 2rem;
@@ -83,7 +80,6 @@
             color: var(--accent-orange);
         }
 
-        /* Hero Banner */
         .hero {
             background-color: var(--primary-teal);
             color: var(--white);
@@ -98,13 +94,6 @@
             margin: 0 auto 1rem auto;
         }
 
-        .hero p {
-            font-size: 1.15rem;
-            max-width: 650px;
-            margin: 0 auto;
-        }
-
-        /* Main Container */
         .container {
             max-width: 850px;
             margin: 3rem auto;
@@ -142,7 +131,6 @@
             line-height: 1.5;
         }
 
-        /* CTA Button */
         .btn-cta-primary {
             display: inline-block;
             background-color: var(--accent-orange);
@@ -155,6 +143,8 @@
             border-radius: 4px;
             text-decoration: none;
             font-size: 1rem;
+            border: none;
+            cursor: pointer;
             transition: background 0.2s ease, transform 0.1s ease;
         }
 
@@ -165,18 +155,124 @@
 
         .cta-wrapper {
             text-align: center;
-            margin-top: 2.5rem;
-            padding-top: 2rem;
-            border-top: 1px solid #e2e8f0;
+            margin-top: 2rem;
         }
 
-        /* Footer */
+        /* Interactive Quiz Section */
+        #quiz-section {
+            display: none;
+            margin-top: 2.5rem;
+            padding-top: 2.5rem;
+            border-top: 2px dashed #e2e8f0;
+        }
+
+        .encouragement-note {
+            background-color: #fff8f0;
+            border: 1px solid var(--accent-orange);
+            color: #9c4221;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .question-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .question-number {
+            font-size: 0.9rem;
+            color: var(--primary-teal);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .question-title {
+            font-size: 1.35rem;
+            color: var(--deep-teal);
+        }
+
+        /* Ranking Matrix Table */
+        .ranking-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+        }
+
+        .ranking-table th {
+            background-color: var(--deep-teal);
+            color: var(--white);
+            font-family: 'Gotham', 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.8rem 0.5rem;
+            text-align: center;
+        }
+
+        .ranking-table td {
+            padding: 1rem 0.8rem;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: middle;
+        }
+
+        .ranking-table tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+
+        .statement-text {
+            font-weight: 700;
+            color: #2d3748;
+            font-size: 0.98rem;
+        }
+
+        .radio-cell {
+            text-align: center;
+            width: 80px;
+        }
+
+        .radio-cell input {
+            transform: scale(1.3);
+            cursor: pointer;
+            accent-color: var(--primary-teal);
+        }
+
+        .validation-warning {
+            display: none;
+            background-color: #fff5f5;
+            color: var(--error-red);
+            border: 1px solid #feb2b2;
+            padding: 0.9rem 1.2rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .validation-notice {
+            font-size: 0.88rem;
+            color: #718096;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
         footer {
             background-color: var(--deep-teal);
             color: var(--white);
             text-align: center;
             padding: 2rem;
             font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .ranking-table th, .ranking-table td {
+                padding: 0.6rem 0.3rem;
+                font-size: 0.85rem;
+            }
+            .radio-cell {
+                width: 50px;
+            }
         }
     </style>
 </head>
@@ -200,7 +296,7 @@
         <h1>Welcome to the Relational Equity Assessment</h1>
     </section>
 
-    <!-- Main Content -->
+    <!-- Main Container -->
     <main class="container">
         
         <div class="content-card">
@@ -221,11 +317,91 @@
                 <p>Once you're done, we will provide you a Relational Equity Profile. Ask others to join you in taking it and get coaching through interactive activities to grow your team culture.</p>
             </div>
 
-            <!-- Start Assessment Action -->
-            <div class="cta-wrapper">
-                <a href="https://forms.gle/7pPRynHYVHiYeFoh8" target="_blank" rel="noopener" class="btn-cta-primary">
+            <!-- Start Button -->
+            <div class="cta-wrapper" id="start-btn-container">
+                <button class="btn-cta-primary" onclick="startAssessment()">
                     Begin 15-Question Assessment
-                </a>
+                </button>
+            </div>
+
+            <!-- Interactive Quiz Section -->
+            <div id="quiz-section">
+                
+                <!-- Encouragement Reminder -->
+                <div class="encouragement-note">
+                    Relax and be objective about yourself – there are no right or wrong answers.
+                </div>
+
+                <!-- Question Header -->
+                <div class="question-header">
+                    <p class="question-number">Question 1 of 15</p>
+                    <h3 class="question-title">When I am at work I prefer to be seen as:</h3>
+                </div>
+
+                <!-- Validation Warning Popup -->
+                <div class="validation-warning" id="error-box">
+                    ⚠️ Please ensure each rank (MOST, 2nd MOST, 3rd MOST, LEAST) is selected exactly once before continuing.
+                </div>
+
+                <!-- Response Ranking Matrix -->
+                <form id="q1-form">
+                    <table class="ranking-table">
+                        <thead>
+                            <tr>
+                                <th style="text-align: left; padding-left: 1rem;">Statement</th>
+                                <th>MOST</th>
+                                <th>2nd MOST</th>
+                                <th>3rd MOST</th>
+                                <th>LEAST</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Choice 1: C - Systematic -->
+                            <tr>
+                                <td class="statement-text">Correct and accurate</td>
+                                <td class="radio-cell"><input type="radio" name="opt_C" value="4"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_C" value="3"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_C" value="2"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_C" value="1"></td>
+                            </tr>
+                            <!-- Choice 2: I - Spirited -->
+                            <tr>
+                                <td class="statement-text">Outgoing and enthusiastic</td>
+                                <td class="radio-cell"><input type="radio" name="opt_I" value="4"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_I" value="3"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_I" value="2"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_I" value="1"></td>
+                            </tr>
+                            <!-- Choice 3: S - Considerate -->
+                            <tr>
+                                <td class="statement-text">Dependable and reliable</td>
+                                <td class="radio-cell"><input type="radio" name="opt_S" value="4"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_S" value="3"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_S" value="2"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_S" value="1"></td>
+                            </tr>
+                            <!-- Choice 4: D - Direct -->
+                            <tr>
+                                <td class="statement-text">Efficient and quick to do the job</td>
+                                <td class="radio-cell"><input type="radio" name="opt_D" value="4"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_D" value="3"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_D" value="2"></td>
+                                <td class="radio-cell"><input type="radio" name="opt_D" value="1"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="validation-notice">
+                        Before clicking continue, check your work and be sure that all statements have been rated choosing each answer only once.
+                    </p>
+
+                    <div style="text-align: right;">
+                        <button type="button" class="btn-cta-primary" onclick="nextQuestion()">
+                            Next Question &rarr;
+                        </button>
+                    </div>
+                </form>
+
             </div>
 
         </div>
@@ -236,6 +412,57 @@
     <footer>
         <p>&copy; 2026 Culturebus. All rights reserved.</p>
     </footer>
+
+    <!-- Scoring & Navigation Script -->
+    <script>
+        // Track overall DISC scores
+        let totalScores = { C: 0, I: 0, S: 0, D: 0 };
+
+        function startAssessment() {
+            document.getElementById('start-btn-container').style.display = 'none';
+            const quizSection = document.getElementById('quiz-section');
+            quizSection.style.display = 'block';
+            quizSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function nextQuestion() {
+            const form = document.getElementById('q1-form');
+            const errorBox = document.getElementById('error-box');
+
+            // Get selected values for each profile line
+            const valC = form.querySelector('input[name="opt_C"]:checked')?.value;
+            const valI = form.querySelector('input[name="opt_I"]:checked')?.value;
+            const valS = form.querySelector('input[name="opt_S"]:checked')?.value;
+            const valD = form.querySelector('input[name="opt_D"]:checked')?.value;
+
+            // Ensure all 4 options are rated
+            if (!valC || !valI || !valS || !valD) {
+                errorBox.style.display = 'block';
+                errorBox.innerText = '⚠️ Please select a rank for every statement before proceeding.';
+                return;
+            }
+
+            // Ensure all 4 ranks (1, 2, 3, 4) are unique
+            const selectedRanks = [valC, valI, valS, valD];
+            const uniqueRanks = new Set(selectedRanks);
+
+            if (uniqueRanks.size !== 4) {
+                errorBox.style.display = 'block';
+                errorBox.innerText = '⚠️ Duplicate ranks detected! Please ensure each answer (MOST, 2nd MOST, 3rd MOST, LEAST) is chosen only once.';
+                return;
+            }
+
+            // Hide error & tally scores
+            errorBox.style.display = 'none';
+            totalScores.C += parseInt(valC);
+            totalScores.I += parseInt(valI);
+            totalScores.S += parseInt(valS);
+            totalScores.D += parseInt(valD);
+
+            alert('Question 1 recorded! Score breakdown so far: ' + JSON.stringify(totalScores));
+            // Next question step ready here!
+        }
+    </script>
 
 </body>
 </html>
